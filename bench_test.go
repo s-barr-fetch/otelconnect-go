@@ -21,8 +21,8 @@ import (
 	"testing"
 
 	"connectrpc.com/connect"
-	pingv1 "connectrpc.com/otelconnect/internal/gen/observability/ping/v1"
-	"connectrpc.com/otelconnect/internal/gen/observability/ping/v1/pingv1connect"
+	pingv1 "github.com/s-barr-fetch/otelconnect-go/internal/gen/observability/ping/v1"
+	"github.com/s-barr-fetch/otelconnect-go/internal/gen/observability/ping/v1/pingv1connect"
 )
 
 func BenchmarkStreamingBase(b *testing.B) {

@@ -20,9 +20,9 @@ package pingv1connect
 
 import (
 	connect "connectrpc.com/connect"
-	v1 "connectrpc.com/otelconnect/internal/gen/observability/ping/v1"
 	context "context"
 	errors "errors"
+	v1 "github.com/s-barr-fetch/otelconnect-go/internal/gen/observability/ping/v1"
 	http "net/http"
 	strings "strings"
 )

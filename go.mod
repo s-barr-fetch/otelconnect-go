@@ -1,4 +1,4 @@
-module connectrpc.com/otelconnect
+module github.com/s-barr-fetch/otelconnect-go
 
 go 1.24
 

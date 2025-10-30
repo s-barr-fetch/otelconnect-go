@@ -2,10 +2,10 @@ otelconnect
 ===========
 
 [![Build](https://github.com/connectrpc/otelconnect-go/actions/workflows/ci.yaml/badge.svg?branch=main)](https://github.com/connectrpc/otelconnect-go/actions/workflows/ci.yaml)
-[![Report Card](https://goreportcard.com/badge/connectrpc.com/otelconnect)](https://goreportcard.com/report/connectrpc.com/otelconnect)
-[![GoDoc](https://pkg.go.dev/badge/connectrpc.com/otelconnect.svg)][godoc]
+[![Report Card](https://goreportcard.com/badge/github.com/s-barr-fetch/otelconnect-go)](https://goreportcard.com/report/github.com/s-barr-fetch/otelconnect-go)
+[![GoDoc](https://pkg.go.dev/badge/github.com/s-barr-fetch/otelconnect-go.svg)][godoc]
 
-`connectrpc.com/otelconnect` adds support for [OpenTelemetry][opentelemetry.io]
+`github.com/s-barr-fetch/otelconnect-go` adds support for [OpenTelemetry][opentelemetry.io]
 tracing and metrics collection to [Connect][connect] servers and clients.
 
 For more on Connect, OpenTelemetry, and `otelconnect`, see the [Connect
@@ -24,11 +24,11 @@ import (
 	"net/http"
 
 	"connectrpc.com/connect"
-	"connectrpc.com/otelconnect"
+	"github.com/s-barr-fetch/otelconnect-go"
 	// Generated from your protobuf schema by protoc-gen-go and
 	// protoc-gen-connect-go.
-	pingv1 "connectrpc.com/otelconnect/internal/gen/observability/ping/v1"
-	"connectrpc.com/otelconnect/internal/gen/observability/ping/v1/pingv1connect"
+	pingv1 "github.com/s-barr-fetch/otelconnect-go/internal/gen/observability/ping/v1"
+	"github.com/s-barr-fetch/otelconnect-go/internal/gen/observability/ping/v1/pingv1connect"
 )
 
 func main() {
@@ -127,9 +127,9 @@ more customizable attribute filtering, use
 Offered under the [Apache 2 license][license].
 
 [Buf Studio]: https://buf.build/studio
-[WithFilter]: https://pkg.go.dev/connectrpc.com/otelconnect#WithFilter
-[WithTrustRemote]: https://pkg.go.dev/connectrpc.com/otelconnect#WithTrustRemote
-[WithoutServerPeerAttributes]: https://pkg.go.dev/connectrpc.com/otelconnect#WithoutServerPeerAttributes
+[WithFilter]: https://pkg.go.dev/github.com/s-barr-fetch/otelconnect-go#WithFilter
+[WithTrustRemote]: https://pkg.go.dev/github.com/s-barr-fetch/otelconnect-go#WithTrustRemote
+[WithoutServerPeerAttributes]: https://pkg.go.dev/github.com/s-barr-fetch/otelconnect-go#WithoutServerPeerAttributes
 [blog]: https://buf.build/blog/connect-a-better-grpc
 [conformance]: https://github.com/connectrpc/conformance
 [connect]: https://github.com/connectrpc/connect-go
@@ -138,7 +138,7 @@ Offered under the [Apache 2 license][license].
 [connect-es]: https://github.com/connectrpc/connect-es
 [docs]: https://connectrpc.com
 [go-support-policy]: https://go.dev/doc/devel/release#policy
-[godoc]: https://pkg.go.dev/connectrpc.com/otelconnect
+[godoc]: https://pkg.go.dev/github.com/s-barr-fetch/otelconnect-go
 [license]: https://github.com/connectrpc/otelconnect-go/blob/main/LICENSE
 [opentelemetry.io]: https://opentelemetry.io/
 [otel-rpc-conventions]: https://opentelemetry.io/docs/specs/semconv/rpc/
